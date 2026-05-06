@@ -2,6 +2,7 @@ public class Empleado : Persona
 {
     private double sueldo;
     public string Cargo;
+
     public double Sueldo
     {
         get {return sueldo;}
@@ -15,18 +16,18 @@ public class Empleado : Persona
         }
     }
 
-    public Empleado (
-            string nombre,
-            string documento,
-            string correo,
-            int edad,
-            double sueldo,
-            string cargo 
-        )
-        :base(nombre, documento, correo, edad);
-        {
-            this.sueldo = sueldo;
-            this.Cargo = cargo;
-        }
+          public Empleado (
+             string nombre,
+             string documento,
+             string correo,
+             int edad,
+             double sueldo,
+             string cargo 
+         )
+         :base(nombre, documento, correo, edad)
+         {
+             this.sueldo = sueldo;
+             this.Cargo = cargo;
+         }
 
 }
