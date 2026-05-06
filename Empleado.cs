@@ -29,5 +29,13 @@ public class Empleado : Persona
              this.sueldo = sueldo;
              this.Cargo = cargo;
          }
+         public overide void MostrarInfo()
+         {
+            base.mostrarInfo();
+            Console.WriteLine("cargo: " + cargo);
+            Console.WriteLine("sueldo: " + sueldo.ToString("no"));
+
+         }
+         public void CalcularSueldo(string tipo)
 
 }
